@@ -76,7 +76,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["lodash", "npm:4.17.21"],\
             ["lodash-es", "npm:4.17.21"],\
             ["luxon", "npm:3.4.4"],\
-            ["moment", "npm:2.30.1"],\
+            ["moment", "npm:2.31.0"],\
             ["moment-timezone", "npm:0.5.45"],\
             ["ms", "npm:2.1.3"],\
             ["murmurhash-js", "npm:1.0.0"],\
@@ -7109,10 +7109,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           ],\
           "linkType": "HARD"\
         }],\
-        ["npm:2.30.1", {\
-          "packageLocation": "./.yarn/cache/moment-npm-2.30.1-1c51a5c631-859236bab1.zip/node_modules/moment/",\
+        ["npm:2.31.0", {\
+          "packageLocation": "./.yarn/cache/moment-npm-2.31.0-f6e03a269c-e29cff3850.zip/node_modules/moment/",\
           "packageDependencies": [\
-            ["moment", "npm:2.30.1"]\
+            ["moment", "npm:2.31.0"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -8360,7 +8360,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["lodash", "npm:4.17.21"],\
             ["lodash-es", "npm:4.17.21"],\
             ["luxon", "npm:3.4.4"],\
-            ["moment", "npm:2.30.1"],\
+            ["moment", "npm:2.31.0"],\
             ["moment-timezone", "npm:0.5.45"],\
             ["ms", "npm:2.1.3"],\
             ["murmurhash-js", "npm:1.0.0"],\
