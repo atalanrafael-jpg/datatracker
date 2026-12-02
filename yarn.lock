@@ -4694,10 +4694,18 @@ browserlist@latest:
   languageName: node
   linkType: hard
 
-"highcharts@npm:11.4.0":
-  version: 11.4.0
-  resolution: "highcharts@npm:11.4.0"
-  checksum: 873e6619148d346223f7a98e3d23c1d58975ef4143d67d57ef88898c967495519b76b47c1f546c48535362bf4542cbe4f9f3423cc4339db152454f86e7887ddf
+"highcharts@npm:11.4.9":
+  version: 11.4.9
+  resolution: "highcharts@npm:11.4.9"
+  peerDependencies:
+    jspdf: ^4.1.0
+    svg2pdf.js: ^2.7.0
+  peerDependenciesMeta:
+    jspdf:
+      optional: true
+    svg2pdf.js:
+      optional: true
+  checksum: acbd9992f7bbecff430cab5c4c7e5dbf6efc78ade8266d49e413ac75dde6ce65a5acec009fe132d105ae95043f0d2d47345dd949f679b1b35e77089ec652a1ef
   languageName: node
   linkType: hard
 
@@ -7054,7 +7062,7 @@ browserlist@latest:
     eslint-plugin-promise: 6.1.1
     eslint-plugin-vue: 9.24.0
     file-saver: 2.0.5
-    highcharts: 11.4.0
+    highcharts: 11.4.9
     html-validate: 8.18.1
     ical.js: 1.5.0
     jquery: 3.7.1
